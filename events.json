@@ -1,442 +1,7 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "source_note": "Researched from organiser pages and listings (Meetup, Luma, Devnovate, indiahackathons.com, HackathonRadar, HackIndia, Reskilll, insiderOne, dev.events, eChai, Atlassian Community, Devpost).",
   "events": [
-    {
-      "id": "devrev-buildathon",
-      "kind": "agenda",
-      "type": "hackathon",
-      "title": "DevRev Computer Conversations Buildathon",
-      "start": "2026-12-01",
-      "time": "12:30",
-      "endTime": "16:30",
-      "area": "Bengaluru",
-      "venue": "Venue on event page",
-      "host": "DevRev",
-      "company": true,
-      "cost": "Free (includes lunch)",
-      "tags": [
-        "AI agents",
-        "Enterprise"
-      ],
-      "url": "https://indiahackathons.com/events/computer-conversations-buildathon",
-      "why": "A short build run by DevRev's own team on its AI teammate Computer, a good way to meet the people behind one of Bengaluru's best-known AI startups."
-    },
-    {
-      "id": "msg91-meta-lunch",
-      "kind": "agenda",
-      "type": "meetup",
-      "title": "MSG91 Lunch & Learn at Meta Bengaluru",
-      "start": "2026-12-02",
-      "time": "10:00",
-      "area": "Indiranagar",
-      "venue": "Meta (Facebook) Bengaluru office, Indiranagar",
-      "host": "MSG91 with Meta",
-      "company": true,
-      "cost": "Free",
-      "tags": [
-        "Messaging",
-        "WhatsApp",
-        "APIs"
-      ],
-      "url": "https://bengaluru2go.in/event/msg91-lunch-learn-at-meta-bengaluru-20261202-7b2e72",
-      "why": "Product and growth teams learn about business messaging inside Meta's Bengaluru office."
-    },
-    {
-      "id": "roscon-india-2026",
-      "kind": "agenda",
-      "type": "conference",
-      "title": "ROSCon India 2026",
-      "start": "2026-12-02",
-      "end": "2026-12-04",
-      "time": "10:00",
-      "area": "Malleshwaram",
-      "venue": "J N Tata Auditorium (IISc), Malleshwaram",
-      "host": "ROS community",
-      "company": false,
-      "cost": "From ₹1,499",
-      "tags": [
-        "Robotics",
-        "ROS",
-        "Physical AI"
-      ],
-      "url": "https://bengaluru2go.in/event/roscon-india-2026-20261202-93d0a4",
-      "why": "The main Robot Operating System conference in India, with robotics startups and researchers showing real hardware."
-    },
-    {
-      "id": "turing-blr-ai-frontier",
-      "kind": "agenda",
-      "type": "meetup",
-      "title": "Turing in Bengaluru: India at the AI Frontier",
-      "start": "2026-12-02",
-      "time": "17:30",
-      "area": "Indiranagar",
-      "venue": "The Humming Tree, Indiranagar",
-      "host": "Turing",
-      "company": true,
-      "tags": [
-        "AI",
-        "LLMs"
-      ],
-      "url": "https://bengaluru2go.in/event/turing-in-bengaluru-india-at-the-ai-frontier-20261202-571649",
-      "why": "An evening with Turing's team and AI engineers on how Indian talent is shaping frontier model training, good for meeting people building LLM data and evals."
-    },
-    {
-      "id": "fifthel-winter-2026",
-      "kind": "agenda",
-      "type": "conference",
-      "title": "The Fifth Elephant Winter Edition 2026",
-      "start": "2026-12-04",
-      "end": "2026-12-05",
-      "time": "09:00",
-      "endTime": "18:00",
-      "area": "Domlur",
-      "venue": "TERI, 4th Main Road, Domlur II Stage",
-      "host": "Hasgeek / The Fifth Elephant",
-      "company": false,
-      "cost": "Paid (annual membership)",
-      "tags": [
-        "Data",
-        "ML",
-        "Analytics"
-      ],
-      "url": "https://hasgeek.com/fifthelephant/winter-2026/",
-      "why": "Hasgeek's data conference, where data scientists and analysts from Bengaluru product companies show how they turn data into decisions.",
-      "note": "Members-only registration when checked."
-    },
-    {
-      "id": "designmyx-26-myntra",
-      "kind": "agenda",
-      "type": "meetup",
-      "title": "DesignMyx'26",
-      "start": "2026-12-04",
-      "time": "15:00",
-      "area": "Bellandur",
-      "venue": "Myntra Office, Marathahalli & Bellandur",
-      "host": "Myntra Design",
-      "company": true,
-      "cost": "Free",
-      "tags": [
-        "Design",
-        "Product"
-      ],
-      "url": "https://bengaluru2go.in/event/designmyx-26-20261204-6df4b5",
-      "why": "Myntra's design team opens its office to product designers, a chance to see how a large consumer app thinks about design at scale."
-    },
-    {
-      "id": "sarvam-guild-voice-agents",
-      "kind": "agenda",
-      "type": "meetup",
-      "title": "Sarvam Guild: Voice Agents",
-      "start": "2026-12-04",
-      "time": "18:00",
-      "area": "Bengaluru",
-      "venue": "Venue on event page",
-      "host": "Sarvam AI",
-      "company": true,
-      "tags": [
-        "AI",
-        "Voice",
-        "Indic"
-      ],
-      "url": "https://bengaluru2go.in/event/sarvam-guild-voice-agents-20261204-972239",
-      "why": "Builders working on Indic voice agents meet Sarvam's team, useful for understanding how India's sovereign-LLM startup thinks about speech products."
-    },
-    {
-      "id": "operators-studio-physical-ai",
-      "kind": "agenda",
-      "type": "meetup",
-      "title": "Operators Studio Deeptech & Physical AI Mixer",
-      "start": "2026-12-04",
-      "time": "18:00",
-      "area": "HSR Layout",
-      "venue": "Parangi Palaya, Bengaluru (exact venue on event page)",
-      "host": "Operators Studio",
-      "company": false,
-      "cost": "Free",
-      "tags": [
-        "Deeptech",
-        "Robotics",
-        "Networking"
-      ],
-      "url": "https://bengaluru2go.in/event/operators-studio-deeptech-physical-ai-mixer-series-bangalore-20261204-7260f9",
-      "why": "A mixer for deeptech and robotics founders and operators, good for meeting people building hardware-heavy startups."
-    },
-    {
-      "id": "devfest-blr-2026",
-      "kind": "agenda",
-      "type": "conference",
-      "title": "DevFest Bengaluru 2026 (GDG Bangalore)",
-      "start": "2026-12-05",
-      "time": "09:00",
-      "endTime": "18:00",
-      "area": "Mahadevapura",
-      "venue": "Google Ananta, Rio Business Park, Mahadevapura",
-      "host": "GDG Bangalore",
-      "company": false,
-      "cost": "Paid (from ₹999)",
-      "tags": [
-        "Google",
-        "Android",
-        "Flutter",
-        "AI",
-        "DevFest"
-      ],
-      "url": "https://gdg.community.dev/events/details/google-gdg-bangalore-presents-devfest-bengaluru-2026/",
-      "why": "Bengaluru's flagship Google developer festival, where you meet Android, web, Flutter and Gemini builders alongside Googlers.",
-      "note": "Tickets at konfhub.com/devfestblr26."
-    },
-    {
-      "id": "javafest-2026",
-      "kind": "agenda",
-      "type": "conference",
-      "title": "JAVAFEST 2026",
-      "start": "2026-12-05",
-      "time": "09:00",
-      "area": "Hosur Road",
-      "venue": "CHRIST University, Hosur Main Road",
-      "host": "Bangalore Java User Group",
-      "company": false,
-      "cost": "Paid (early bird ₹800)",
-      "tags": [
-        "Java",
-        "JVM",
-        "Spring"
-      ],
-      "url": "https://www.meetup.com/bangalorejug/events/316892990/",
-      "why": "Bangalore JUG's annual one-day conference draws JVM engineers and speakers from Bengaluru's product companies."
-    },
-    {
-      "id": "zero-trust-redhat",
-      "kind": "agenda",
-      "type": "meetup",
-      "title": "The Zero-Trust Enclave: Securing Clusters, Workloads and Citizen Data",
-      "start": "2026-12-05",
-      "time": "09:00",
-      "area": "Bagmane Tech Park",
-      "venue": "Red Hat India, Bagmane Constellation Tech Park",
-      "host": "Confidential Computing Bangalore Community",
-      "company": true,
-      "tags": [
-        "Security",
-        "Kubernetes",
-        "Cloud native"
-      ],
-      "url": "https://www.meetup.com/confidential-computing-bangalore-community/events/317101247/",
-      "why": "Platform and security engineers at Red Hat's office dig into zero-trust for Kubernetes clusters and workloads."
-    },
-    {
-      "id": "threat-intel-hack-lossfunk",
-      "kind": "agenda",
-      "type": "hackathon",
-      "title": "Threat Intelligence & Threat Modelling Hackathon",
-      "start": "2026-12-05",
-      "time": "10:00",
-      "area": "Indiranagar",
-      "venue": "Lossfunk, Indiranagar",
-      "host": "AI Safety India (at Lossfunk)",
-      "company": false,
-      "cost": "Free",
-      "tags": [
-        "Security",
-        "Hackathon"
-      ],
-      "url": "https://www.aisafetyindia.org/hackathons/threat-intelligence-and-threat-modelling-hackathon-bengaluru-2026",
-      "why": "A one-day security build at Lossfunk's research space with security engineers and AI researchers.",
-      "note": "RSVP on Luma: lu.ma/wb7prj5v."
-    },
-    {
-      "id": "women-automation-uipath",
-      "kind": "agenda",
-      "type": "meetup",
-      "title": "A Women in Automation Meet: Learn, Delegate, Lead",
-      "start": "2026-12-05",
-      "time": "10:30",
-      "area": "Marathahalli",
-      "venue": "UiPath, PE Onyx, Marathahalli",
-      "host": "UiPath community",
-      "company": true,
-      "cost": "Free",
-      "tags": [
-        "Automation",
-        "Women in tech"
-      ],
-      "url": "https://bengaluru2go.in/event/a-women-in-automation-meet-learn-delegate-lead-20261205-8a2a91",
-      "why": "Women working in automation and AI meet at UiPath's office to share how they lead and delegate with agents."
-    },
-    {
-      "id": "htmd-conf-2026",
-      "kind": "agenda",
-      "type": "conference",
-      "title": "HTMD Conference 2026",
-      "start": "2026-12-05",
-      "time": "08:00",
-      "area": "Bellandur",
-      "venue": "Microsoft, Prestige Ferns Galaxy, Bellandur",
-      "host": "HTMD Community",
-      "company": true,
-      "tags": [
-        "Microsoft",
-        "Intune",
-        "Cloud"
-      ],
-      "url": "https://bengaluru2go.in/event/htmd-conference-2026-20261205-02147f",
-      "why": "A day at Microsoft's Bengaluru office with Intune, endpoint and cloud admins and Microsoft MVPs sharing how they run device fleets."
-    },
-    {
-      "id": "ai-sec-summit-flipkart",
-      "kind": "agenda",
-      "type": "conference",
-      "title": "AI-SEC Community December Summit, Bangalore Chapter",
-      "start": "2026-12-05",
-      "time": "08:30",
-      "endTime": "13:00",
-      "area": "Bellandur",
-      "venue": "Flipkart (ETV Campus), Tower 5A, Embassy Tech Village, Bellandur",
-      "host": "AI-SEC Community",
-      "company": true,
-      "cost": "Free (host approval required)",
-      "tags": [
-        "Security",
-        "AI"
-      ],
-      "url": "https://luma.com/00se3goc",
-      "why": "Security engineers and AI practitioners meet at Flipkart's campus to talk about securing LLM apps and agents."
-    },
-    {
-      "id": "ai-security-nokia",
-      "kind": "agenda",
-      "type": "meetup",
-      "title": "AI Security: Strategy and Implementation",
-      "start": "2026-12-05",
-      "time": "10:00",
-      "area": "Hebbal",
-      "venue": "Nokia, Hebbal & Nagawara",
-      "host": "AI Meetups by Deep Tech Stars",
-      "company": true,
-      "tags": [
-        "AI",
-        "Security"
-      ],
-      "url": "https://www.meetup.com/deeptechstars/events/317408161/",
-      "why": "A morning at Nokia's campus on how enterprises put AI security into practice, with security leads and ML engineers in the room."
-    },
-    {
-      "id": "agentic-saturday-harness-4",
-      "kind": "agenda",
-      "type": "meetup",
-      "title": "Agentic Saturday 4th Edition (AAIF x CDF x AI Dev Circle x Harness)",
-      "start": "2026-12-05",
-      "time": "10:00",
-      "area": "HSR Layout",
-      "venue": "Harness.io R&D Labs, HSR Layout",
-      "host": "AAIF, CDF, AI Dev Circle and Harness",
-      "company": true,
-      "cost": "Free",
-      "tags": [
-        "AI",
-        "Agents",
-        "DevOps"
-      ],
-      "url": "https://bengaluru2go.in/event/agentic-saturday-aaif-x-cdf-x-ai-dev-circle-x-harness-4th-ed-20261205-b5c28c",
-      "why": "Hands-on agentic AI and CI/CD talks at Harness's R&D lab, where you meet platform engineers and the people building agent tooling."
-    },
-    {
-      "id": "ai-agents-prod-data",
-      "kind": "agenda",
-      "type": "meetup",
-      "title": "Building AI Agents on Production-ready Data",
-      "start": "2026-12-05",
-      "area": "Kalyan Nagar",
-      "venue": "43 Workspace, Kalyan Nagar & Hennur",
-      "host": "Data and AI Forum",
-      "company": false,
-      "cost": "Free",
-      "tags": [
-        "AI",
-        "Agents",
-        "Data"
-      ],
-      "url": "https://www.meetup.com/data-ai-forum/events/317450486/",
-      "why": "Data engineers and AI builders compare notes on getting agents to work on real company data rather than demos.",
-      "note": "Listings disagree on start time (11:00 vs 13:30); check the event page."
-    },
-    {
-      "id": "ai-dev-circle-bolna",
-      "kind": "agenda",
-      "type": "meetup",
-      "title": "Building the Next Generation of AI Experiences (AI Dev Circle x Bolna)",
-      "start": "2026-12-05",
-      "time": "14:00",
-      "area": "Bellandur",
-      "venue": "Kariyammana Agrahara, Bengaluru (exact venue on event page)",
-      "host": "AI Dev Circle x Bolna",
-      "company": true,
-      "cost": "Free",
-      "tags": [
-        "AI",
-        "Voice"
-      ],
-      "url": "https://bengaluru2go.in/event/building-the-next-generation-of-ai-experiences-ai-dev-circle-20261205-4d2337",
-      "why": "Meet the Bolna voice-AI startup team and other AI app builders, and hear how they design conversational products."
-    },
-    {
-      "id": "olake-lakehouse-workshop",
-      "kind": "agenda",
-      "type": "workshop",
-      "title": "Lakehouse Build Workshop",
-      "start": "2026-12-05",
-      "time": "15:00",
-      "area": "HSR Layout",
-      "venue": "OLake, HSR Layout",
-      "host": "OLake",
-      "company": true,
-      "cost": "Free",
-      "tags": [
-        "Data engineering",
-        "Lakehouse",
-        "Hands-on"
-      ],
-      "url": "https://bengaluru2go.in/event/lakehouse-build-workshop-20261205-fac8ae",
-      "why": "A hands-on session at OLake's office building an open lakehouse, with the startup's engineers on hand to answer questions."
-    },
-    {
-      "id": "salt-3-ml-reading",
-      "kind": "agenda",
-      "type": "meetup",
-      "title": "SALT #3: Theory-focused ML Paper Reading Group",
-      "start": "2026-12-05",
-      "time": "16:00",
-      "area": "Koramangala",
-      "venue": "KHB Games Village, Koramangala",
-      "host": "SALT reading group",
-      "company": false,
-      "cost": "Free",
-      "tags": [
-        "ML",
-        "Research"
-      ],
-      "url": "https://bengaluru2go.in/event/salt-3-theory-focused-ml-paper-reading-group-20261205-2e4516",
-      "why": "A small group of ML researchers and engineers working through theory papers together, good for deep conversations rather than pitches."
-    },
-    {
-      "id": "hackyard-hacker-night",
-      "kind": "agenda",
-      "type": "meetup",
-      "title": "Hackyard Hacker Night: Bengaluru",
-      "start": "2026-12-06",
-      "time": "18:00",
-      "area": "HSR Layout",
-      "venue": "HSR Layout (exact venue on event page)",
-      "host": "Hackyard",
-      "company": true,
-      "tags": [
-        "Builders",
-        "Demos"
-      ],
-      "url": "https://bengaluru2go.in/event/hackyard-hacker-night-bengaluru-20261206-770435",
-      "why": "An informal evening for hackers to build and demo side projects alongside the Hackyard team."
-    },
     {
       "id": "aaif-anniversary-blr",
       "kind": "agenda",
@@ -458,24 +23,44 @@
       "why": "The city's agent-builder community marks a year of meetups, a good room for meeting regulars from the agentic AI scene."
     },
     {
+      "id": "pause-ai-dec",
+      "kind": "agenda",
+      "type": "meetup",
+      "title": "When Should We Pause AI?",
+      "start": "2026-12-08",
+      "time": "18:30",
+      "area": "Indiranagar",
+      "venue": "Venue on event page",
+      "host": "Organiser on event page",
+      "company": false,
+      "cost": "Free",
+      "tags": [
+        "AI safety",
+        "Discussion"
+      ],
+      "url": "https://bengaluru2go.in/event/when-should-we-pause-ai-20261208-faaedb",
+      "why": "A small evening discussion for people who want to think seriously about AI risk with others who build and study it."
+    },
+    {
       "id": "gains",
       "kind": "agenda",
       "type": "conference",
       "title": "Great International AI Native Summit (GAINS)",
       "start": "2026-12-09",
       "end": "2026-12-10",
-      "area": "Bengaluru",
-      "venue": "Venue to be announced",
+      "area": "Hosur Road",
+      "venue": "NIMHANS Convention Centre",
       "host": "Saltmarch (organiser of GIDS)",
       "company": false,
-      "cost": "Paid",
+      "cost": "From ₹8,999",
       "tags": [
         "Coding agents",
         "Evals",
         "AI in production"
       ],
       "url": "https://conferenceindex.org/event/great-international-ai-native-summit-gains-2026-december-bengaluru-in",
-      "why": "Engineering-first AI summit: orchestration, evaluation, observability and governance of AI systems."
+      "why": "Engineering-first AI summit: orchestration, evaluation, observability and governance of AI systems.",
+      "time": "08:00"
     },
     {
       "id": "aiboomi-demo-room-dec",
@@ -484,7 +69,7 @@
       "title": "AIBoomi Demo Room | BLR",
       "start": "2026-12-09",
       "time": "16:00",
-      "area": "Bengaluru",
+      "area": "Indiranagar",
       "venue": "Venue on event page",
       "host": "AIBoomi",
       "company": false,
@@ -537,6 +122,146 @@
       "why": "Analytics engineers meet at Fivetran's office to share how they model and test data in production."
     },
     {
+      "id": "mcp-hackathon-knotic",
+      "kind": "agenda",
+      "type": "hackathon",
+      "title": "Bangalore Hackathon: Beyond Tool Calling with MCP",
+      "start": "2026-12-10",
+      "time": "10:00",
+      "area": "HSR Layout",
+      "venue": "Quad AI School of Technology and Business, HSR Layout",
+      "host": "Hackmamba and KNOTiC",
+      "company": false,
+      "cost": "Free (approval needed)",
+      "tags": [
+        "MCP",
+        "Agents",
+        "Hands-on"
+      ],
+      "url": "https://luma.com/bangalore-hackathon",
+      "why": "A one-day build with developers pushing MCP past simple tool calls, useful for meeting people working on agents.",
+      "endTime": "20:00",
+      "prize": "Trophies and swag"
+    },
+    {
+      "id": "ai-founders-mixer-bhive",
+      "kind": "agenda",
+      "type": "meetup",
+      "title": "AI Founders Mixer",
+      "start": "2026-12-10",
+      "time": "17:30",
+      "area": "Bellandur",
+      "venue": "BHIVE Premium, Bellandur",
+      "host": "BHIVE Startup Labs",
+      "company": true,
+      "cost": "Free",
+      "tags": [
+        "AI",
+        "Founders",
+        "Networking"
+      ],
+      "url": "https://luma.com/bhive-9a07",
+      "why": "A short, informal mixer to meet AI founders and startup builders on the Outer Ring Road side of the city.",
+      "endTime": "18:30"
+    },
+    {
+      "id": "clickhouse-observability-dec",
+      "kind": "agenda",
+      "type": "meetup",
+      "title": "ClickHouse: Logs, Metrics & Traces at Scale, Without the Bill Shock",
+      "start": "2026-12-10",
+      "time": "18:00",
+      "area": "Bellandur",
+      "venue": "Aloft by Marriott Bengaluru Outer Ring Road",
+      "host": "ClickHouse",
+      "company": true,
+      "cost": "Free",
+      "tags": [
+        "Observability",
+        "Databases"
+      ],
+      "url": "https://bengaluru2go.in/event/logs-metrics-traces-at-scale-without-the-bill-shock-20261210-1486a2",
+      "why": "An evening with the ClickHouse team and engineers trying to run observability at scale without runaway costs.",
+      "endTime": "21:00"
+    },
+    {
+      "id": "voice-ai-day-blr",
+      "kind": "agenda",
+      "type": "meetup",
+      "title": "Voice AI Day Bengaluru",
+      "start": "2026-12-10",
+      "time": "18:45",
+      "area": "Indiranagar",
+      "venue": "HAL 2nd Stage (exact venue on event page)",
+      "host": "Voice AI Space",
+      "company": false,
+      "cost": "Free",
+      "tags": [
+        "Voice AI"
+      ],
+      "url": "https://bengaluru2go.in/event/voice-ai-day-bengaluru-20261210-c5cd8d",
+      "why": "A community evening for people building voice agents, one of the busiest corners of the Bengaluru AI scene.",
+      "endTime": "21:45"
+    },
+    {
+      "id": "aixgpu-investor-connect",
+      "kind": "agenda",
+      "type": "meetup",
+      "title": "AI X GPU Pre Summit: Investors and VC Connect",
+      "start": "2026-12-11",
+      "time": "16:00",
+      "area": "Bengaluru",
+      "venue": "Venue on event page",
+      "host": "Organiser on event page",
+      "company": false,
+      "cost": "Free",
+      "tags": [
+        "AI infrastructure",
+        "Investors"
+      ],
+      "url": "https://bengaluru2go.in/event/ai-x-gpu-pre-summit-investors-and-vc-connect-20261211-234bd4",
+      "why": "A pre-summit networking session aimed at connecting AI builders with investors."
+    },
+    {
+      "id": "build-agents-omega",
+      "kind": "agenda",
+      "type": "workshop",
+      "title": "Build Agents with Omega",
+      "start": "2026-12-11",
+      "time": "18:00",
+      "area": "Bengaluru",
+      "venue": "Venue on event page",
+      "host": "Organiser on event page",
+      "company": false,
+      "cost": "Free",
+      "tags": [
+        "Agents",
+        "Hands-on"
+      ],
+      "url": "https://bengaluru2go.in/event/build-agents-with-omega-20261211-55bccc",
+      "why": "A Friday-evening agent-building session to meet other hands-on builders."
+    },
+    {
+      "id": "demo-nights-hsr",
+      "kind": "agenda",
+      "type": "meetup",
+      "title": "Demo Nights: AI, SaaS & Deeptech Only",
+      "start": "2026-12-11",
+      "time": "18:00",
+      "area": "HSR Layout",
+      "venue": "Enzyme HSR 17",
+      "host": "Organiser on event page",
+      "company": false,
+      "cost": "Free",
+      "tags": [
+        "Demos",
+        "SaaS",
+        "Deeptech"
+      ],
+      "url": "https://bengaluru2go.in/event/demo-nights-ai-saas-deeptech-only-20261211-79d6a3",
+      "why": "See live products from AI, SaaS and deeptech startups and talk to the founders showing them."
+    },
+    {
       "id": "lspe-yahoo-dec-2026",
       "kind": "agenda",
       "type": "meetup",
@@ -582,7 +307,7 @@
       "title": "Laravel Bengaluru: December 2026",
       "start": "2026-12-12",
       "time": "15:00",
-      "area": "Bengaluru",
+      "area": "HSR Layout",
       "venue": "Venue on event page",
       "host": "Laravel Bengaluru",
       "company": false,
@@ -647,19 +372,19 @@
       "tags": [
         "Python"
       ],
-      "url": "https://bengaluru2go.in/event/bangpypers-x-dataart-meetup-20261212-94fce5",
+      "url": "https://www.meetup.com/bangpypers/events/312819341/",
       "why": "Bengaluru's long-running Python group meets at DataArt, a friendly room of Python developers across web, data and ML."
     },
     {
       "id": "hack-hours-dec-12",
       "kind": "agenda",
       "type": "hackathon",
-      "title": "Hack Hours: build sessions by Memro, Celesto, SafeDep, Kira, Bandr and more",
+      "title": "Hack Summit 2026: 20 startup-run Hack Hours",
       "start": "2026-12-12",
-      "time": "15:00",
+      "time": "14:00",
       "area": "HSR Layout",
       "venue": "HSR Layout (exact venue on event page)",
-      "host": "Various AI startups (Hack Hour series)",
+      "host": "Magicball with various AI startups",
       "company": true,
       "cost": "Free",
       "tags": [
@@ -668,9 +393,10 @@
         "Security",
         "Hands-on"
       ],
-      "url": "https://bengaluru2go.in/event/two-agents-one-repo-give-claude-code-and-codex-a-shared-memo-20261212-d2d1d0",
+      "url": "https://luma.com/hack-summit-2026",
       "why": "An afternoon of one-hour builds, each run by a startup's own team, so you meet founders and see their agent and security tools up close.",
-      "note": "Several parallel sessions; each startup has its own RSVP page."
+      "note": "Approval required. Hour-long sessions run in parallel, most at 15:00, and may need their own RSVP.",
+      "endTime": "19:00"
     },
     {
       "id": "botgauge-breakathon",
@@ -713,6 +439,200 @@
       "why": "A 24-hour in-person AI orchestration hackathon by HackerRank where hiring teams watch who ships."
     },
     {
+      "id": "agent-attribution-hack",
+      "kind": "agenda",
+      "type": "hackathon",
+      "title": "Agent Attribution Hackathon, Bengaluru",
+      "start": "2026-12-12",
+      "time": "09:00",
+      "area": "Bengaluru",
+      "venue": "Venue shared with approved guests",
+      "host": "AI Safety India, with Apart Research and Abarian",
+      "company": false,
+      "cost": "Free",
+      "tags": [
+        "AI safety",
+        "Agents",
+        "Research"
+      ],
+      "url": "https://www.aisafetyindia.org/hackathons/agent-attribution-hackathon-bengaluru-2026",
+      "why": "A research sprint with AI safety people working out how to trace what agents did and who is responsible.",
+      "endTime": "17:00",
+      "prize": "$8,000",
+      "note": "In-person day of a Dec 11-13 online sprint; submissions close Dec 14, 17:29 IST."
+    },
+    {
+      "id": "mongodb-ug-dec",
+      "kind": "agenda",
+      "type": "meetup",
+      "title": "MUG Bengaluru: Level Up with MongoDB",
+      "start": "2026-12-12",
+      "time": "09:00",
+      "area": "Bengaluru",
+      "venue": "Venue on event page",
+      "host": "Bengaluru MongoDB User Group",
+      "company": false,
+      "tags": [
+        "Databases",
+        "MongoDB"
+      ],
+      "url": "https://www.meetup.com/mongodb-usergroup-bengaluru/events/317659621/",
+      "why": "Backend and data developers who use MongoDB day to day compare notes at the local user group."
+    },
+    {
+      "id": "swift-on-server-ws",
+      "kind": "agenda",
+      "type": "workshop",
+      "title": "Swift on Server Hands-on Workshop",
+      "start": "2026-12-12",
+      "time": "09:30",
+      "area": "Vasanth Nagar",
+      "venue": "Venue on event page",
+      "host": "Organiser on event page",
+      "company": false,
+      "cost": "Free",
+      "tags": [
+        "Swift",
+        "Backend"
+      ],
+      "url": "https://bengaluru2go.in/event/swift-on-server-hands-on-workshop-20261212-08264a",
+      "why": "A hands-on morning with Swift developers taking the language beyond iOS to the backend."
+    },
+    {
+      "id": "vulncon-handshake",
+      "kind": "agenda",
+      "type": "meetup",
+      "title": "Vulncon Handshake",
+      "start": "2026-12-12",
+      "time": "09:45",
+      "area": "Ulsoor",
+      "venue": "Venue on event page",
+      "host": "Vulncon",
+      "company": false,
+      "cost": "Free",
+      "tags": [
+        "Security"
+      ],
+      "url": "https://bengaluru2go.in/event/vulncon-handshake-20261212-ef8399",
+      "why": "Meet security researchers and practitioners from the Vulncon community."
+    },
+    {
+      "id": "buildathon-growth-safl",
+      "kind": "agenda",
+      "type": "hackathon",
+      "title": "AI Buildathon for Economic Growth",
+      "start": "2026-12-12",
+      "time": "10:00",
+      "area": "Koramangala",
+      "venue": "Venue on event page",
+      "host": "Growth Teams x SAFL",
+      "company": false,
+      "cost": "Free",
+      "tags": [
+        "AI",
+        "Public policy"
+      ],
+      "url": "https://bengaluru2go.in/event/ai-buildathon-for-economic-growth-growth-teams-x-safl-20261212-a12b28",
+      "why": "Build AI tools for economic growth alongside policy people, a different crowd from the usual developer hackathon."
+    },
+    {
+      "id": "merry-shipmas-blr",
+      "kind": "agenda",
+      "type": "hackathon",
+      "title": "Merry Shipmas Bengaluru",
+      "start": "2026-12-12",
+      "time": "10:00",
+      "area": "Koramangala",
+      "venue": "Zo House Bangalore, Koramangala",
+      "host": "NERDCONF with Nebius Developer Community",
+      "company": false,
+      "cost": "Free",
+      "tags": [
+        "AI",
+        "Hackathon"
+      ],
+      "url": "https://luma.com/t1bhjc0d",
+      "why": "Kick off a week-long holiday AI hackathon in a room full of people who like to ship.",
+      "endTime": "18:00",
+      "prize": "$1,500 in Nebius credits",
+      "note": "The hackathon continues online; ship by Dec 19, 23:59 PT."
+    },
+    {
+      "id": "kafka-blr-dec",
+      "kind": "agenda",
+      "type": "meetup",
+      "title": "Apache Kafka Meetup Bangalore",
+      "start": "2026-12-12",
+      "time": "11:00",
+      "area": "Rajajinagar",
+      "venue": "Zeliot, Rajajinagar",
+      "host": "Bangalore Apache Kafka, Data & AI",
+      "company": false,
+      "tags": [
+        "Kafka",
+        "Streaming",
+        "Data"
+      ],
+      "url": "https://www.meetup.com/bangalore-kafka-data-ai/events/317603085/",
+      "why": "Streaming and data platform engineers meet at Zeliot to talk Kafka in practice."
+    },
+    {
+      "id": "lossfunk-mixer-6",
+      "kind": "agenda",
+      "type": "meetup",
+      "title": "Lossfunk Research Mixers, Vol. 6",
+      "start": "2026-12-12",
+      "time": "14:00",
+      "area": "Indiranagar",
+      "venue": "Venue on event page",
+      "host": "Lossfunk",
+      "company": false,
+      "cost": "Free",
+      "tags": [
+        "AI research"
+      ],
+      "url": "https://bengaluru2go.in/event/lossfunk-research-mixers-vol-6-20261212-b43800",
+      "why": "Meet independent AI researchers around Lossfunk and hear how they choose problems."
+    },
+    {
+      "id": "bio-ai-salon-1",
+      "kind": "agenda",
+      "type": "meetup",
+      "title": "Bio+AI Bengaluru Salon #1",
+      "start": "2026-12-12",
+      "time": "15:00",
+      "area": "HSR Layout",
+      "venue": "Bitshala Bitspace, HSR Layout",
+      "host": "Organiser on event page",
+      "company": false,
+      "cost": "Free",
+      "tags": [
+        "Biotech",
+        "AI"
+      ],
+      "url": "https://bengaluru2go.in/event/bio-ai-bengaluru-salon-1-20261212-2b14d4",
+      "why": "The first gathering of a new group where biology and AI people meet."
+    },
+    {
+      "id": "code-for-compassion",
+      "kind": "agenda",
+      "type": "hackathon",
+      "title": "Code for Compassion Bangalore: Winter Edition",
+      "start": "2026-12-12",
+      "area": "Kodihalli",
+      "venue": "The Yard Co-working Space, Kodihalli",
+      "host": "Electric Sheep",
+      "company": false,
+      "cost": "Free",
+      "tags": [
+        "AI",
+        "Social impact"
+      ],
+      "url": "https://www.meetup.com/electric-sheep/events/317639892/",
+      "why": "Meet technologists using AI for animal welfare and other compassionate causes.",
+      "note": "Listings disagree on the start time (15:00 or 17:00); check the event page."
+    },
+    {
       "id": "stripe-tpf-make-it-count",
       "kind": "agenda",
       "type": "meetup",
@@ -731,6 +651,44 @@
       "why": "Product managers and founders hear from Stripe on payments and growth, with The Product Folks' strong PM community."
     },
     {
+      "id": "system-one-extraction",
+      "kind": "agenda",
+      "type": "hackathon",
+      "title": "System One Extraction Challenge",
+      "start": "2026-12-13",
+      "time": "11:00",
+      "area": "Indiranagar",
+      "venue": "Venue on event page",
+      "host": "Organiser on event page",
+      "company": false,
+      "cost": "Free",
+      "tags": [
+        "AI",
+        "Challenge"
+      ],
+      "url": "https://bengaluru2go.in/event/system-one-extraction-challenge-20261213-3a1e3f",
+      "why": "A Sunday challenge session for technically curious AI builders."
+    },
+    {
+      "id": "build-hired-sprint",
+      "kind": "agenda",
+      "type": "hackathon",
+      "title": "Build & Hired Sprint",
+      "start": "2026-12-13",
+      "area": "Sarjapur Road",
+      "venue": "The Hub, Sarjapur Road",
+      "host": "Workelate",
+      "company": true,
+      "cost": "Free",
+      "tags": [
+        "Hiring",
+        "Solo"
+      ],
+      "url": "https://bengaluru2go.in/event/build-hired-sprint-20261213-2a25eb",
+      "why": "A solo build sprint for experienced professionals, run by Workelate with hiring in mind.",
+      "note": "Registration on Unstop is listed as open until Dec 19; confirm the date."
+    },
+    {
       "id": "enterprise-ai-summit-magicball",
       "kind": "agenda",
       "type": "conference",
@@ -747,7 +705,7 @@
       ],
       "url": "https://luma.com/enterprise-summit",
       "why": "A curated summit backed by ElevenLabs, Galileo and Bessemer where enterprise buyers meet AI startup founders.",
-      "note": "Luma page shows registration closed; join the waitlist if it reopens."
+      "note": "Luma page shows registration closed and does not state the year; confirm with Magicball before going."
     },
     {
       "id": "hipc-2026",
@@ -769,25 +727,42 @@
       "why": "An international research conference where HPC and systems researchers present alongside industry engineers."
     },
     {
-      "id": "pitch10",
+      "id": "seed-to-scale-physical-ai",
       "kind": "agenda",
       "type": "meetup",
-      "title": "Bengaluru Pitch Circuit 10",
-      "start": "2026-12-18",
+      "title": "Seed to Scale: Physical AI Applications",
+      "start": "2026-12-16",
+      "time": "14:30",
+      "area": "Bengaluru",
+      "venue": "Laxmi Sagar Layout (exact venue on event page)",
+      "host": "Organiser on event page",
+      "company": false,
+      "cost": "Free",
+      "tags": [
+        "Robotics",
+        "Physical AI",
+        "Startups"
+      ],
+      "url": "https://bengaluru2go.in/event/seed-to-scale-physical-ai-applications-20261216-654350",
+      "why": "Meet people taking robotics and physical AI from early idea to real deployments."
+    },
+    {
+      "id": "pitch-days-3",
+      "kind": "agenda",
+      "type": "meetup",
+      "title": "Pitch Days: Edition #3",
+      "start": "2026-12-17",
       "time": "18:00",
-      "endTime": "21:00",
       "area": "Indiranagar",
-      "venue": "BHIVE Platinum Address Maker, Indiranagar",
-      "host": "BHIVE Startup Labs × The Startup Tales",
-      "company": true,
-      "cost": null,
+      "venue": "Indiranagar 1st Stage (exact venue on event page)",
+      "host": "Organiser on event page",
+      "company": false,
       "tags": [
         "Startups",
-        "Pitching",
-        "Investors"
+        "Pitching"
       ],
-      "url": "https://luma.com/BHIVE_STARTUP_LABS",
-      "why": "Founders and investors in one room. Go a second time and you'll already know people."
+      "url": "https://blr.community/events/luma-evt-tagv3fu9ioooyps",
+      "why": "Watch early founders pitch and get to know them before anyone else does."
     },
     {
       "id": "datahub-india-dec",
@@ -809,40 +784,60 @@
       "why": "Data platform engineers swap notes on metadata, catalogs and lineage with the DataHub open-source community."
     },
     {
-      "id": "bangpypers-dec-2026",
+      "id": "aixgpu-leaders-connect",
       "kind": "agenda",
       "type": "meetup",
-      "title": "BangPypers Python Meetup (December)",
-      "start": "2026-12-19",
-      "time": "10:30",
+      "title": "AI X GPU Pre Summit: AI Leaders Connect",
+      "start": "2026-12-18",
+      "time": "16:00",
       "area": "Bengaluru",
       "venue": "Venue on event page",
-      "host": "BangPypers",
+      "host": "Organiser on event page",
       "company": false,
+      "cost": "Free",
       "tags": [
-        "Python"
+        "AI infrastructure",
+        "Networking"
       ],
-      "url": "https://www.meetup.com/bangpypers/events/312819341/",
-      "why": "The monthly Python meetup is a reliable place to meet working Python and data engineers from across the city."
+      "url": "https://bengaluru2go.in/event/ai-x-gpu-pre-summit-ai-leaders-connect-20261218-472daa",
+      "why": "A pre-summit networking session for people leading AI work."
     },
     {
-      "id": "ksug-ai-13-hpe",
+      "id": "agentic-frontier-vc",
       "kind": "agenda",
       "type": "meetup",
-      "title": "KSUG.AI India #13 Meetup",
-      "start": "2026-12-19",
-      "time": "09:00",
-      "area": "Whitefield",
-      "venue": "Hewlett Packard Enterprise, Whitefield",
-      "host": "KSUG.AI India",
-      "company": true,
+      "title": "Agentic Frontier: Founders & VC",
+      "start": "2026-12-18",
+      "time": "18:00",
+      "area": "Koramangala",
+      "venue": "Venue on event page",
+      "host": "Organiser on event page",
+      "company": false,
       "tags": [
-        "Kubernetes",
-        "AI",
-        "Cloud"
+        "Agents",
+        "Founders",
+        "Investors"
       ],
-      "url": "https://bengaluru2go.in/event/ksug-ai-india-13-meetup-20261219-02bd7d",
-      "why": "A morning at HPE's campus with cloud-native and AI infrastructure engineers sharing what they run in production."
+      "url": "https://bengaluru2go.in/event/agentic-frontier-founders-vc-20261218-6fb106",
+      "why": "Founders building agents and the investors looking at them, in one Koramangala room."
+    },
+    {
+      "id": "cyber-chaupal-4",
+      "kind": "agenda",
+      "type": "meetup",
+      "title": "Cyber Chaupal Bengaluru (4th Edition)",
+      "start": "2026-12-18",
+      "time": "18:00",
+      "area": "Bengaluru",
+      "venue": "Venue on event page",
+      "host": "Cyber Chaupal",
+      "company": false,
+      "cost": "Free",
+      "tags": [
+        "Security"
+      ],
+      "url": "https://bengaluru2go.in/event/cyber-chaupal-bengaluru-4th-edition-20261218-2d0eaa",
+      "why": "An informal evening with the local cyber security crowd."
     },
     {
       "id": "azure-sql-ug-dec",
@@ -920,12 +915,123 @@
       "why": "Robotics and hardware builders show working demos, a rare chance to see physical AI products and meet their makers."
     },
     {
+      "id": "user-agents-blr",
+      "kind": "agenda",
+      "type": "meetup",
+      "title": "User & Agents Bengaluru",
+      "start": "2026-12-19",
+      "time": "09:30",
+      "area": "Indiranagar",
+      "venue": "Lossfunk, Indiranagar",
+      "host": "Lossfunk (venue)",
+      "company": false,
+      "cost": "Free",
+      "tags": [
+        "Agents",
+        "UX"
+      ],
+      "url": "https://bengaluru2go.in/event/user-agents-bengaluru-20261219-2ab1b6",
+      "why": "Builders thinking about how people and agents work together, hosted at the Lossfunk lab."
+    },
+    {
+      "id": "enterprise-ai-meetup-dec",
+      "kind": "agenda",
+      "type": "meetup",
+      "title": "Enterprise AI Meetup (December Edition)",
+      "start": "2026-12-19",
+      "time": "10:00",
+      "area": "Bellandur",
+      "venue": "Primeco The Hub, Bellandur",
+      "host": "Bangalore AI Developers Group",
+      "company": false,
+      "cost": "Free",
+      "tags": [
+        "AI",
+        "Enterprise"
+      ],
+      "url": "https://www.meetup.com/bangalore-ai-tech-talks/events/317653072/",
+      "why": "Meet engineers from larger companies putting AI into production systems.",
+      "endTime": "13:00"
+    },
+    {
+      "id": "harness-kong-observability",
+      "kind": "agenda",
+      "type": "meetup",
+      "title": "Beyond the Black Box: Observability in the Age of AI",
+      "start": "2026-12-19",
+      "area": "Bengaluru",
+      "venue": "Venue on event page",
+      "host": "Harness x Kong",
+      "company": true,
+      "tags": [
+        "Observability",
+        "AI",
+        "Platform"
+      ],
+      "url": "https://allevents.in/bengaluru/beyond-the-black-box-observability-in-the-age-of-ai/4700031226806335",
+      "why": "Platform and SRE engineers meet the Harness and Kong teams to talk about seeing inside AI systems."
+    },
+    {
+      "id": "workflows-survive-failure",
+      "kind": "agenda",
+      "type": "meetup",
+      "title": "Workflows That Survive Failure",
+      "start": "2026-12-19",
+      "time": "11:00",
+      "area": "Kalyan Nagar",
+      "venue": "43 Workspace, Kalyan Nagar",
+      "host": "Data and AI Forum",
+      "company": false,
+      "tags": [
+        "Reliability",
+        "Workflows"
+      ],
+      "url": "https://www.meetup.com/data-ai-forum/events/317669016/",
+      "why": "Backend and data engineers share how they keep long-running workflows from breaking."
+    },
+    {
+      "id": "caffeinated-hours-security",
+      "kind": "agenda",
+      "type": "meetup",
+      "title": "Caffeinated Hours: Security Circle",
+      "start": "2026-12-19",
+      "time": "16:00",
+      "area": "HSR Layout",
+      "venue": "Venue on event page",
+      "host": "Organiser on event page",
+      "company": false,
+      "cost": "Free",
+      "tags": [
+        "Security",
+        "Coffee"
+      ],
+      "url": "https://bengaluru2go.in/event/caffeinated-hours-security-circle-20261219-4ee247",
+      "why": "A relaxed coffee catch-up with security people in HSR."
+    },
+    {
+      "id": "oss-contribution-social",
+      "kind": "agenda",
+      "type": "meetup",
+      "title": "Open Source Contribution Social",
+      "start": "2026-12-27",
+      "time": "11:00",
+      "area": "Bengaluru",
+      "venue": "Venue on event page",
+      "host": "Organiser on event page",
+      "company": false,
+      "tags": [
+        "Open source"
+      ],
+      "url": "https://bengaluru2go.in/event/open-source-contribution-social-20261227-de861a",
+      "why": "Contribute to open source in company, an easy way to meet maintainers and contributors over the holidays."
+    },
+    {
       "id": "vlsi-design-2027",
       "kind": "agenda",
       "type": "conference",
       "title": "International Conference on VLSI Design 2027",
-      "start": "2027-01-01",
-      "end": "2027-01-05",
+      "start": "2027-01-02",
+      "end": "2027-01-06",
       "area": "Whitefield",
       "venue": "Sheraton Grand Bengaluru Whitefield Hotel & Convention Center",
       "host": "VLSI Society of India",
@@ -934,9 +1040,49 @@
         "Semiconductors",
         "VLSI"
       ],
-      "url": "https://bengaluru2go.in/event/international-conference-on-vlsi-design-20270101-fdc272",
+      "url": "https://vlsid.org/registration/",
       "why": "India's main chip-design conference, where you meet semiconductor engineers, researchers and chip startups.",
-      "note": "Dates as listed on bengaluru2go; confirm on the conference site."
+      "note": "Workshops on Jan 2-3, main conference Jan 4-6."
+    },
+    {
+      "id": "pitch10",
+      "kind": "agenda",
+      "type": "meetup",
+      "title": "Bengaluru Pitch Circuit 10",
+      "start": "2027-01-08",
+      "time": "18:00",
+      "endTime": "21:00",
+      "area": "Indiranagar",
+      "venue": "BHIVE Platinum Address Maker, Indiranagar",
+      "host": "BHIVE Startup Labs × The Startup Tales",
+      "company": true,
+      "cost": "Free (invite-only)",
+      "tags": [
+        "Startups",
+        "Pitching",
+        "Investors"
+      ],
+      "url": "https://luma.com/xhjtd8nu",
+      "why": "Founders and investors in one room. Go a second time and you'll already know people.",
+      "note": "Moved to Jan 8. About 30 people, apply on Luma; no walk-ins."
+    },
+    {
+      "id": "geekyants-software-factory",
+      "kind": "agenda",
+      "type": "meetup",
+      "title": "AI Coding & Software Factory",
+      "start": "2027-01-09",
+      "time": "14:00",
+      "area": "Bengaluru",
+      "venue": "Venue on event page",
+      "host": "GeekyAnts",
+      "company": true,
+      "tags": [
+        "AI coding",
+        "Agents"
+      ],
+      "url": "https://www.meetup.com/geekyants-events-meetup-group/events/317574640/",
+      "why": "Meet the GeekyAnts team and developers experimenting with AI-driven software production."
     },
     {
       "id": "ai-india-expo-2027",
@@ -958,6 +1104,26 @@
       "why": "A three-day expo where AI vendors and startups show products, good for scanning the market in one place."
     },
     {
+      "id": "ksug-ai-13-hpe",
+      "kind": "agenda",
+      "type": "meetup",
+      "title": "KSUG.AI India #13 Meetup",
+      "start": "2027-01-16",
+      "time": "09:00",
+      "area": "Whitefield",
+      "venue": "Hewlett Packard Enterprise, IWF Campus, Whitefield Main Road",
+      "host": "KSUG.AI India",
+      "company": true,
+      "tags": [
+        "Kubernetes",
+        "AI",
+        "Cloud"
+      ],
+      "url": "https://www.meetup.com/bangalore-kubernetes-meetup/events/316324557/",
+      "why": "A morning at HPE's campus with cloud-native and AI infrastructure engineers sharing what they run in production.",
+      "note": "The organiser now lists this for Jan 16 (was Dec 19)."
+    },
+    {
       "id": "bangpypers-jan-2027",
       "kind": "agenda",
       "type": "meetup",
@@ -972,7 +1138,27 @@
         "Python"
       ],
       "url": "https://www.meetup.com/bangpypers/events/315439158/",
-      "why": "The monthly Python meetup is a reliable place to meet working Python and data engineers from across the city."
+      "why": "The monthly Python meetup is a reliable place to meet working Python and data engineers from across the city.",
+      "endTime": "14:00",
+      "cost": "Free"
+    },
+    {
+      "id": "physical-ai-agents-jan",
+      "kind": "agenda",
+      "type": "meetup",
+      "title": "Harnessing Physical AI & AI Agents",
+      "start": "2027-01-16",
+      "time": "11:00",
+      "area": "Bengaluru",
+      "venue": "Venue on event page",
+      "host": "Organiser on event page",
+      "company": false,
+      "tags": [
+        "Physical AI",
+        "Agents"
+      ],
+      "url": "https://bengaluru2go.in/event/harnessing-physical-ai-ai-agents-20270116-dca984",
+      "why": "A Saturday session where robotics and agent builders overlap."
     },
     {
       "id": "ghci-2027",
@@ -998,6 +1184,66 @@
       "note": "Day 1 is for under-25s; days 2–3 for mid and senior careers."
     },
     {
+      "id": "aiboomi-demo-room-jan",
+      "kind": "agenda",
+      "type": "meetup",
+      "title": "AIBoomi Demo Room BLR (January)",
+      "start": "2027-01-20",
+      "time": "16:00",
+      "area": "Bengaluru",
+      "venue": "Venue on event page",
+      "host": "AIBoomi",
+      "company": false,
+      "cost": "Free",
+      "tags": [
+        "Startups",
+        "AI",
+        "Demos"
+      ],
+      "url": "https://bengaluru2go.in/event/aiboomi-demo-room-blr-20270120-cca942",
+      "why": "Early-stage AI startups demo their products to founders and investors in the AIBoomi community."
+    },
+    {
+      "id": "fifthel-winter-2026",
+      "kind": "agenda",
+      "type": "conference",
+      "title": "The Fifth Elephant Winter Edition",
+      "start": "2027-01-22",
+      "end": "2027-01-23",
+      "time": "09:00",
+      "endTime": "18:00",
+      "area": "Domlur",
+      "venue": "TERI, 4th Main Road, Domlur II Stage",
+      "host": "Hasgeek / The Fifth Elephant",
+      "company": false,
+      "cost": "Paid",
+      "tags": [
+        "Data",
+        "ML",
+        "Analytics"
+      ],
+      "url": "https://hasgeek.com/fifthelephant/winter-2027/",
+      "why": "Hasgeek's data conference, where data scientists and analysts from Bengaluru product companies show how they turn data into decisions.",
+      "note": "Now listed for Jan 22-23 (earlier listed for Dec 4-5); ticket price not announced."
+    },
+    {
+      "id": "ai-and-you-technexus",
+      "kind": "agenda",
+      "type": "meetup",
+      "title": "AI and You: Bengaluru",
+      "start": "2027-01-23",
+      "time": "09:00",
+      "area": "Marathahalli",
+      "venue": "Prestige Ferns Galaxy",
+      "host": "TechNexus Community",
+      "company": false,
+      "tags": [
+        "AI"
+      ],
+      "url": "https://blr.community/events/meetup-317713039",
+      "why": "A community AI morning to meet developers from the Outer Ring Road tech corridor."
+    },
+    {
       "id": "fun-ocaml-2027",
       "kind": "agenda",
       "type": "conference",
@@ -1016,6 +1262,79 @@
       "why": "A community conference for OCaml and functional programmers, a niche but deeply technical crowd."
     },
     {
+      "id": "founders-day-jan",
+      "kind": "agenda",
+      "type": "meetup",
+      "title": "Founders Day",
+      "start": "2027-01-30",
+      "time": "14:00",
+      "area": "Bengaluru",
+      "venue": "Awfis Prestige DotCom",
+      "host": "Organiser on event page",
+      "company": false,
+      "tags": [
+        "Founders",
+        "Networking"
+      ],
+      "url": "https://blr.community/events/luma-evt-unz78dpti4jbbe8",
+      "why": "An afternoon to meet other founders and compare notes early in the year."
+    },
+    {
+      "id": "odoo-community-days-2027",
+      "kind": "agenda",
+      "type": "conference",
+      "title": "Odoo Community Days 2027",
+      "start": "2027-02-05",
+      "time": "08:30",
+      "area": "Tumakuru Road",
+      "venue": "Bangalore International Exhibition Centre (BIEC)",
+      "host": "Odoo",
+      "company": true,
+      "tags": [
+        "ERP",
+        "Open source"
+      ],
+      "url": "https://bengaluru2go.in/event/odoo-community-days-2027-20270205-62f348",
+      "why": "Odoo's community event in India, where you meet its developers, partners and business users."
+    },
+    {
+      "id": "product-mixer-4",
+      "kind": "agenda",
+      "type": "meetup",
+      "title": "Bangalore Product Mixer #4",
+      "start": "2027-02-06",
+      "time": "18:00",
+      "area": "Bengaluru",
+      "venue": "Craig Park Layout (exact venue on event page)",
+      "host": "Product Reactor",
+      "company": false,
+      "tags": [
+        "Product",
+        "Networking"
+      ],
+      "url": "https://blr.community/events/luma-evt-1j5svzp9zlkuq0c",
+      "why": "Meet product managers and product-minded builders and hear how they decide what to make."
+    },
+    {
+      "id": "ms-frontier-tour-blr",
+      "kind": "agenda",
+      "type": "conference",
+      "title": "Microsoft Frontier Tour: Bengaluru",
+      "start": "2027-02-15",
+      "area": "Bengaluru",
+      "venue": "Venue to be announced",
+      "host": "Microsoft",
+      "company": true,
+      "cost": "Free (registration required)",
+      "tags": [
+        "AI",
+        "Copilot",
+        "Azure"
+      ],
+      "url": "https://aitour.microsoft.com",
+      "why": "A free day of workshops and demos with Microsoft engineers and the companies adopting their AI tools."
+    },
+    {
       "id": "vibecode",
       "kind": "agenda",
       "type": "hackathon",
@@ -1032,20 +1351,117 @@
         "AI"
       ],
       "url": "https://indiahackathons.com/events/ai-vibecoding-hackathon-2026",
-      "why": "Two-day build. Register early; it's one of the few already announced for 2027."
+      "why": "Two-day build. Register early; it's one of the few already announced for 2027.",
+      "prize": "₹8,00,000"
+    },
+    {
+      "id": "atlassian-builders-2027",
+      "kind": "agenda",
+      "type": "conference",
+      "title": "Atlassian Team for Builders: Bengaluru",
+      "start": "2027-02-25",
+      "area": "Bengaluru",
+      "venue": "Venue to be announced",
+      "host": "Atlassian",
+      "company": true,
+      "tags": [
+        "Atlassian",
+        "Developers"
+      ],
+      "url": "https://eventnews.in/events/atlassian-team-for-builders-bengaluru-2027/",
+      "why": "Atlassian's builder event, a chance to meet its product teams and the developers who extend its tools.",
+      "end": "2027-02-27",
+      "note": "Registration not open yet; from a third-party listing."
+    },
+    {
+      "id": "gafx-2027",
+      "kind": "agenda",
+      "type": "conference",
+      "title": "Bengaluru GAFX 2027",
+      "start": "2027-02-27",
+      "area": "Seshadripuram",
+      "venue": "The Lalit Ashok, Bengaluru",
+      "host": "ABAI and Government of Karnataka",
+      "company": false,
+      "tags": [
+        "Gaming",
+        "VFX",
+        "XR"
+      ],
+      "url": "https://gafx.in/",
+      "why": "Meet game developers, animators and XR studios at the state-backed creative technology summit.",
+      "end": "2027-03-01"
+    },
+    {
+      "id": "pgconf-india-2027",
+      "kind": "agenda",
+      "type": "conference",
+      "title": "PGConf India 2027",
+      "start": "2027-03-02",
+      "area": "Bengaluru",
+      "venue": "Venue on event page",
+      "host": "PGConf India",
+      "company": false,
+      "tags": [
+        "PostgreSQL",
+        "Databases"
+      ],
+      "url": "https://pgconf.in/",
+      "why": "The main PostgreSQL gathering in India, full of database engineers and contributors.",
+      "end": "2027-03-05"
+    },
+    {
+      "id": "ai-devcon-2027",
+      "kind": "agenda",
+      "type": "conference",
+      "title": "AI DevCon 2027",
+      "start": "2027-03-04",
+      "area": "Hosur Road",
+      "venue": "NIMHANS Convention Centre",
+      "host": "Open Source For You (OSFY)",
+      "company": false,
+      "tags": [
+        "AI",
+        "Open source",
+        "Workshops"
+      ],
+      "url": "https://www.aidevcon.in/",
+      "why": "Two days of talks and workshops with developers building AI on open-source tools.",
+      "end": "2027-03-05"
+    },
+    {
+      "id": "aiboomi-one-27",
+      "kind": "agenda",
+      "type": "conference",
+      "title": "AIBoomi ONE '27: Tech Leaders & Researchers",
+      "start": "2027-03-04",
+      "time": "13:45",
+      "area": "Bengaluru",
+      "venue": "Venue on event page",
+      "host": "AIBoomi",
+      "company": false,
+      "cost": "From ₹9,322",
+      "tags": [
+        "AI",
+        "Founders",
+        "Research"
+      ],
+      "url": "https://bengaluru2go.in/event/aiboomi-one-27-tech-leaders-researchers-20270304-67e647",
+      "why": "Meet the tech leaders and researchers in one of India's active AI startup communities.",
+      "end": "2027-03-05"
     },
     {
       "id": "mlds-2027",
       "kind": "agenda",
       "type": "conference",
       "title": "MLDS 2027: Machine Learning Developers Summit",
-      "start": "2027-02-25",
-      "end": "2027-02-26",
+      "start": "2027-03-16",
+      "end": "2027-03-17",
       "area": "Hosur Road",
       "venue": "NIMHANS Convention Centre",
       "host": "AIM Media House",
       "company": false,
-      "cost": "From ₹6,000 + GST (early bird till Dec 15)",
+      "cost": "From ₹6,000 + GST (early bird till Dec 18)",
       "tags": [
         "ML",
         "GenAI",
@@ -1053,7 +1469,9 @@
       ],
       "url": "https://mlds.analyticsindiamag.com/tickets",
       "why": "A large ML developer summit where engineers from Indian AI teams and GCCs present real production work.",
-      "note": "Early-bird pricing ends 2026-12-15; prices rise in stages after that."
+      "note": "Now listed for March 16-17; some listings still show Feb 25-26, so confirm before buying.",
+      "time": "09:00",
+      "endTime": "18:00"
     },
     {
       "id": "inceptrix-3",
@@ -1078,26 +1496,6 @@
       "note": "Round 1 closes Dec 24; on-ground finale Feb 19–20, 2027."
     },
     {
-      "id": "udaya-2-dsce",
-      "kind": "campus",
-      "type": "hackathon",
-      "title": "UDAYA 2.O",
-      "start": "2026-12-04",
-      "end": "2026-12-04",
-      "area": "Kumaraswamy Layout",
-      "venue": "Dayananda Sagar College of Engineering, Kumaraswamy Layout",
-      "host": "Dayananda Sagar College of Engineering",
-      "company": false,
-      "cost": "Free",
-      "deadline": "2026-12-02",
-      "tags": [
-        "Students",
-        "Teams of 4"
-      ],
-      "url": "https://techsnap.in/hackathons/udaya-2-o-dee38f8c",
-      "why": "A campus hackathon at DSCE where you meet student builders from Bengaluru colleges."
-    },
-    {
       "id": "starforge",
       "kind": "campus",
       "type": "hackathon",
@@ -1118,25 +1516,63 @@
       "note": "24-hour finale on Dec 12-13, starting 10:00."
     },
     {
-      "id": "lablab-amd-academy",
-      "kind": "online",
+      "id": "venturex-26-bmsit",
+      "kind": "campus",
       "type": "hackathon",
-      "title": "Lablab x AMD AI Academy Challenge",
-      "start": "2026-09-01",
-      "deadline": "2026-12-01",
-      "host": "AMD × lablab.ai",
-      "company": true,
+      "title": "VentureX '26",
+      "end": "2026-12-14",
+      "deadline": "2026-12-14",
+      "area": "Yelahanka",
+      "venue": "BMS Institute of Technology and Management (hybrid)",
+      "host": "BMSITM",
       "cost": "Free",
-      "prize": "$5,000",
+      "tags": [
+        "Innovation",
+        "Students"
+      ],
+      "url": "https://unstop.com/competitions/venturex-26-bms-insitute-of-technology-and-management-1841617",
+      "why": "An innovation contest for student teams that brings out early founders on campus.",
+      "note": "Registration closes as Dec 15 begins; event dates on Unstop."
+    },
+    {
+      "id": "prompted-iimb",
+      "kind": "campus",
+      "type": "hackathon",
+      "title": "PromptEd 2026",
+      "end": "2026-12-15",
+      "deadline": "2026-12-15",
+      "area": "Bannerghatta Road",
+      "venue": "IIM Bangalore (hybrid)",
+      "host": "IIM Bangalore",
+      "cost": "Free",
+      "prize": "₹70,000",
       "tags": [
         "AI",
-        "GPU",
-        "AMD"
+        "Prompting"
       ],
-      "url": "https://lablab.ai/ai-hackathons/amd-lablab-ai-academy-challenge",
-      "why": "Gets you into the lablab.ai builder community and hands-on with AMD's GPU cloud, and it is still possible to join late.",
-      "note": "Individuals only; needs an AMD Developer account.",
-      "end": "2026-12-01"
+      "url": "https://unstop.com/competitions/prompted-2026-iim-bangalore-1805783",
+      "why": "A prompting competition open to students and professionals, a way to meet the IIM Bangalore crowd.",
+      "note": "Registration closes Dec 15; event dates on Unstop."
+    },
+    {
+      "id": "tech4bharat-2026",
+      "kind": "campus",
+      "type": "hackathon",
+      "title": "Tech4Bharat 2026",
+      "start": "2026-12-25",
+      "end": "2026-12-27",
+      "area": "Palace Grounds",
+      "venue": "Bangalore Palace (grand finale)",
+      "host": "Karnataka Arya Vysya Mahasabha with JanAI and RV College of Engineering",
+      "cost": "Preliminary round free; finale fee not announced",
+      "prize": "₹15 lakh",
+      "tags": [
+        "Students",
+        "National"
+      ],
+      "url": "https://www.thegavshackathon.com/",
+      "why": "A national student hackathon with a finale at Bangalore Palace, useful for meeting strong college teams.",
+      "note": "Preliminary round is online."
     },
     {
       "id": "nfl-bdb-2027",
@@ -1199,62 +1635,6 @@
       "end": "2026-12-22"
     },
     {
-      "id": "agentverse",
-      "kind": "online",
-      "type": "hackathon",
-      "title": "AgentVerse '26 (supported by OpenAI)",
-      "start": "2026-10-30",
-      "end": "2026-11-30",
-      "deadline": "2026-11-30",
-      "host": "HackIndia",
-      "cost": "Free",
-      "tags": [
-        "AI agents",
-        "OpenAI"
-      ],
-      "url": "https://hackindia.org/2026/agentverse-26-supported-by-openai",
-      "why": "Month-long virtual agent build, open worldwide."
-    },
-    {
-      "id": "kiroween-2026",
-      "kind": "online",
-      "type": "hackathon",
-      "title": "Kiroween 2026 (Kiro / AWS)",
-      "start": "2026-10-30",
-      "deadline": "2026-12-04",
-      "host": "Kiro (AWS), on Devpost",
-      "company": true,
-      "cost": "Free",
-      "prize": "$100,000",
-      "tags": [
-        "AI",
-        "Agents",
-        "Devtools",
-        "AWS"
-      ],
-      "url": "https://kiroween.devpost.com/",
-      "why": "A large AWS-backed global build-off where founders and indie developers ship agent-built apps in public, with a Best Startup prize.",
-      "note": "Closes Dec 4, 2:00 PM PT (Dec 5, 3:30 AM IST).",
-      "end": "2026-12-04"
-    },
-    {
-      "id": "aiforlaw",
-      "kind": "online",
-      "type": "hackathon",
-      "title": "AI for Lawyers Hackathon",
-      "start": "2026-11-02",
-      "end": "2026-12-01",
-      "deadline": "2026-11-11",
-      "host": "HackIndia",
-      "cost": "Free",
-      "tags": [
-        "Legal tech",
-        "AI"
-      ],
-      "url": "https://hackindia.org/2026/ai-for-lawyers-hackathon",
-      "why": "Registration closes Nov 11; build runs to Dec 1."
-    },
-    {
       "id": "qnx-hack-2026",
       "kind": "online",
       "type": "hackathon",
@@ -1276,98 +1656,42 @@
       "end": "2026-12-15"
     },
     {
-      "id": "firebase-hybridai",
+      "id": "contextcon-yugabyte",
       "kind": "online",
       "type": "hackathon",
-      "title": "#BuildHybridAI 2026 (Firebase AI Logic)",
-      "start": "2026-11-09",
-      "end": "2026-11-30",
-      "deadline": "2026-11-30",
-      "host": "Google (on Devpost)",
+      "title": "ContextCon: Remember Everything",
+      "host": "YugabyteDB",
       "company": true,
-      "cost": "Free",
-      "prize": "$10,000",
+      "deadline": "2027-01-17",
       "tags": [
-        "Firebase",
-        "On-device AI",
-        "Gemini"
-      ],
-      "url": "https://firebasehybridaihackathon.devpost.com/",
-      "why": "Google-run challenge to build apps that mix on-device and cloud AI with Firebase AI Logic, a good way to learn the stack Google is pushing to mobile and web developers.",
-      "note": "Submissions close Nov 30, 14:00 PT (Dec 1, 03:30 IST)."
-    },
-    {
-      "id": "spectov",
-      "kind": "online",
-      "type": "hackathon",
-      "title": "SpectoV National Hackathon (SNH '26)",
-      "deadline": "2026-11-30",
-      "host": "SpectoV (Internshala)",
-      "company": true,
-      "prize": "₹2 lakh",
-      "tags": [
-        "National"
-      ],
-      "url": "https://internshala.com/competitions/spectov-national-hackathon-2026/",
-      "why": "National online hackathon; register by Nov 30.",
-      "end": "2026-12-06",
-      "note": "Registration closes Nov 30 (or when 250 seats fill); the hackathon runs Dec 1–6, individuals only."
-    },
-    {
-      "id": "anna-ai-os-challenge",
-      "kind": "online",
-      "type": "hackathon",
-      "title": "Anna AI OS Founding Builder Challenge 2026",
-      "deadline": "2026-11-30",
-      "host": "Talentsec Technology",
-      "company": true,
-      "cost": "Free",
-      "prize": "$80,000 (as listed)",
-      "tags": [
-        "AI",
         "Agents",
-        "Startup"
+        "Memory"
       ],
-      "url": "https://www.nextknock.in/hackathons/anna-ai-os-founding-builder-challenge-2026-6fff34fb",
-      "why": "Recruits founding builders for an AI OS startup, a direct route to an early-stage founding team.",
-      "note": "Found only on listing sites; verify details before entering."
+      "url": "https://hackerearth.com/lp/challenges/contextcon",
+      "why": "Build agents with lasting memory and get your work in front of the YugabyteDB team.",
+      "start": "2026-11-07",
+      "end": "2027-01-17",
+      "cost": "Free",
+      "prize": "$10,000"
     },
     {
-      "id": "emma-hackathon-2026",
+      "id": "cloud9-jetbrains",
       "kind": "online",
       "type": "hackathon",
-      "title": "emma Hackathon 2026: Multi-Cloud GPU Infra",
-      "deadline": "2026-12-01",
-      "host": "emma",
+      "title": "Cloud9 x JetBrains: Sky's The Limit",
+      "host": "Cloud9 and JetBrains",
       "company": true,
-      "cost": "Free",
-      "prize": "$50,000",
+      "deadline": "2027-01-12",
       "tags": [
-        "Cloud",
-        "GPU",
-        "Infra"
+        "Esports",
+        "AI coding"
       ],
-      "url": "https://hackathon.emma.ms/",
-      "why": "An infra-focused hackathon that connects you with cloud and MLOps engineers building on multi-cloud GPU tooling.",
-      "note": "Deadline from a hackathon directory; confirm on the page."
-    },
-    {
-      "id": "msft-agent-a-thon-dec",
-      "kind": "online",
-      "type": "hackathon",
-      "title": "Microsoft Agent-a-Thon (December 2026)",
-      "start": "2026-12-03",
-      "end": "2026-12-03",
-      "host": "Microsoft",
-      "company": true,
+      "url": "https://eventnews.in/events/cloud9-jetbrains-hackathon-2026/",
+      "why": "Build esports tools with JetBrains products, with GDC trips for category winners.",
+      "start": "2026-11-17",
+      "end": "2027-01-12",
       "cost": "Free",
-      "tags": [
-        "AI",
-        "Agents",
-        "Copilot Studio"
-      ],
-      "url": "https://www.microsoft.com/en-us/events/local-events/microsoft-agent-a-thon",
-      "why": "A Microsoft-run build day for Copilot Studio agents aimed at working professionals, with three skill tiers."
+      "prize": "$25,000"
     },
     {
       "id": "mlh-ghw-oss-dec",
@@ -1386,76 +1710,6 @@
       ],
       "url": "https://ghw.mlh.com/events",
       "why": "A week of live MLH workshops and challenges with student hackers worldwide, and an easy route to your first open-source contributions."
-    },
-    {
-      "id": "launchpad-hacks",
-      "kind": "online",
-      "type": "hackathon",
-      "title": "LaunchPad Hacks",
-      "end": "2026-12-04",
-      "host": "Hack4TodayOrg, on Devpost",
-      "company": false,
-      "cost": "Free",
-      "deadline": "2026-12-04",
-      "tags": [
-        "Students",
-        "Beginner"
-      ],
-      "url": "https://www.insiderone.in/go/event/61aeaca8-6cf5-4adf-8ade-7bc26fb97f9e?s=hackathons-online",
-      "why": "A global student hackathon focused on launching first products, good for beginners."
-    },
-    {
-      "id": "ai-for-medicine-hack",
-      "kind": "online",
-      "type": "hackathon",
-      "title": "AI for Medicine: A Global Student Hackathon on the Future of Care",
-      "end": "2026-12-04",
-      "host": "Open Health AI Collective, on Devpost",
-      "company": false,
-      "cost": "Free",
-      "deadline": "2026-12-04",
-      "tags": [
-        "AI",
-        "Health",
-        "Students"
-      ],
-      "url": "https://www.insiderone.in/go/event/012ffd92-c211-446d-aeea-6003bd0cdf93?s=hackathons-online",
-      "why": "Students build health-AI projects and meet clinicians and researchers who mentor the event."
-    },
-    {
-      "id": "acttrident-ai-hack",
-      "kind": "online",
-      "type": "hackathon",
-      "title": "ActTrident AI Hackathon 2026",
-      "end": "2026-12-05",
-      "host": "ActTrident",
-      "company": true,
-      "cost": "Free",
-      "prize": "₹65,000",
-      "deadline": "2026-12-05",
-      "tags": [
-        "AI"
-      ],
-      "url": "https://www.insiderone.in/go/event/9efaad6d-8c54-475d-8d68-60a3bd118492?s=hackathons-online",
-      "why": "A short Indian AI hackathon run by a startup, good for meeting its founders and other early-career builders."
-    },
-    {
-      "id": "hackyard-adaption-dataset",
-      "kind": "online",
-      "type": "hackathon",
-      "title": "Adaption Dataset Challenge",
-      "end": "2026-12-06",
-      "host": "Hackyard Technologies",
-      "company": true,
-      "cost": "Free",
-      "prize": "₹10,000",
-      "deadline": "2026-12-06",
-      "tags": [
-        "Data",
-        "AI"
-      ],
-      "url": "https://www.insiderone.in/go/event/afeaf588-a941-47d2-bb55-0041eb5a58ff?s=hackathons-online",
-      "why": "A dataset-building challenge from Hackyard that rewards careful data work over flashy demos."
     },
     {
       "id": "deck-the-pixels",
@@ -1546,23 +1800,6 @@
       "why": "Build a daily game on Reddit's developer platform; winners get seen by Reddit's games team and millions of users."
     },
     {
-      "id": "rack-it-up-2026",
-      "kind": "online",
-      "type": "hackathon",
-      "title": "Rack It Up 2026: 48-Hour Online Hackathon by Rack'Em",
-      "end": "2026-12-08",
-      "host": "Rack'Em",
-      "company": false,
-      "cost": "Free",
-      "deadline": "2026-12-08",
-      "tags": [
-        "48 hours",
-        "Students"
-      ],
-      "url": "https://techsnap.in/hackathons/rack-it-up-2026-48-hour-online-hackathon-by-rack-em-2a165e52",
-      "why": "A 48-hour online sprint for student teams, quick to join and good practice under time pressure."
-    },
-    {
       "id": "hackodisha-6",
       "kind": "online",
       "type": "hackathon",
@@ -1579,6 +1816,24 @@
       "url": "https://hackodisha-6a.devfolio.co/",
       "why": "One of eastern India's best-known student hackathons, with a large community of Devfolio builders.",
       "note": "Apply-by date from a listing; confirm on Devfolio."
+    },
+    {
+      "id": "rack-it-up-2026",
+      "kind": "online",
+      "type": "hackathon",
+      "title": "Rack It Up 2026: 48-Hour Online Hackathon by Rack'Em",
+      "end": "2026-12-13",
+      "host": "Rack'Em",
+      "company": false,
+      "cost": "Free",
+      "deadline": "2026-12-09",
+      "tags": [
+        "48 hours",
+        "Open to all"
+      ],
+      "url": "https://eventnews.in/events/rack-it-up-2026/",
+      "why": "A 48-hour online sprint open to developers and students across India, quick to join and good practice under time pressure.",
+      "start": "2026-12-11"
     },
     {
       "id": "aws-msp-ai-hack",
@@ -1708,6 +1963,43 @@
       "why": "A big-prize AI product hackathon where you go from prompt to a working product and get noticed by judges from industry."
     },
     {
+      "id": "quantumard-2027",
+      "kind": "online",
+      "type": "hackathon",
+      "title": "Quantumard National Hackathon 2027",
+      "host": "Quantumard",
+      "company": false,
+      "deadline": "2026-12-15",
+      "tags": [
+        "Students",
+        "National"
+      ],
+      "url": "https://internshala.com/competitions/quantumard-national-hackathon-2027/",
+      "why": "A national student hackathon where cross-college teams are welcome, so you can meet teammates from elsewhere.",
+      "end": "2027-03-01",
+      "prize": "₹10,000 cash plus internships",
+      "cost": "₹200 each if shortlisted; entry is free",
+      "note": "Students only, teams of 2-5; pre-registration closes Dec 15."
+    },
+    {
+      "id": "chainshift-web3",
+      "kind": "online",
+      "type": "hackathon",
+      "title": "ChainShift 2026: Web3 Hackathon",
+      "host": "Hack4Hack",
+      "company": false,
+      "deadline": "2026-12-16",
+      "tags": [
+        "Web3"
+      ],
+      "url": "https://eventnews.in/events/chainshift-2026-web3-hackathon/",
+      "why": "Team up with Web3 builders on India-focused problem statements.",
+      "start": "2026-12-18",
+      "end": "2026-12-30",
+      "prize": "$1,500",
+      "cost": "₹999 per shortlisted team; registration is free"
+    },
+    {
       "id": "cosmo",
       "kind": "online",
       "type": "hackathon",
@@ -1725,6 +2017,22 @@
       ],
       "url": "https://indiahackathons.com/events/cosmo-hacks-2026",
       "why": "Short weekend online hackathon over the holidays."
+    },
+    {
+      "id": "hackday-2-decodep",
+      "kind": "online",
+      "type": "hackathon",
+      "title": "Hackday 2.0",
+      "host": "DECODEP Community",
+      "company": false,
+      "tags": [
+        "24 hours"
+      ],
+      "url": "https://eventnews.in/events/hackday-2-0/",
+      "why": "A 24-hour online build with a paid prize pool and an internship for the winner.",
+      "start": "2026-12-19",
+      "end": "2026-12-20",
+      "prize": "₹60,000"
     },
     {
       "id": "arbiter-hacks-v1",
@@ -1759,6 +2067,42 @@
       "url": "https://internshala.com/competitions/sutram-2026-isea-igdtuw-national-hackathon/",
       "why": "A national security-focused student hackathon backed by the government's ISEA programme.",
       "note": "Date shown on the Internshala listing; confirm the exact deadline on the organiser page."
+    },
+    {
+      "id": "united-hacks-v8",
+      "kind": "online",
+      "type": "hackathon",
+      "title": "United Hacks V8",
+      "host": "Hack United",
+      "company": false,
+      "deadline": "2027-01-10",
+      "tags": [
+        "Students",
+        "Global"
+      ],
+      "url": "https://unitedhacksv8.devpost.com/",
+      "why": "A friendly global student hackathon that rewards pitching as well as code.",
+      "start": "2027-01-08",
+      "end": "2027-01-10",
+      "prize": "$18,700+",
+      "note": "Students aged 13+."
+    },
+    {
+      "id": "winter-of-code-6",
+      "kind": "online",
+      "type": "hackathon",
+      "title": "Winter of Code 6.0",
+      "host": "GDG On Campus IIIT Kalyani",
+      "company": false,
+      "deadline": "2026-12-31",
+      "tags": [
+        "Open source",
+        "Beginners"
+      ],
+      "url": "https://woc6.devfolio.co/schedule",
+      "why": "Contribute to open-source projects with mentors, with no team needed.",
+      "start": "2027-01-10",
+      "end": "2027-01-20"
     },
     {
       "id": "cognizant-agentic-web",
